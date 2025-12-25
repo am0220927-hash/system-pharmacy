@@ -1,0 +1,48 @@
+# PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tauri
+src-tauri/target/
+src-tauri/Cargo.lock
+node_modules/
+.DS_Store
+
+# قاعدة البيانات
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ملفات مؤقتة
+*.log
+*.tmp
+*.temp
+
+# ملفات البناء
+*.exe
+*.msi
+*.dmg
+

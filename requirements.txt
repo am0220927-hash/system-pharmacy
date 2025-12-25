@@ -1,0 +1,23 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.3
+Flask-WTF==1.1.1
+WTForms==3.0.1
+Werkzeug==2.3.7
+python-dateutil==2.8.2
+Pillow==10.0.1
+openai==1.3.0
+schedule==1.2.0
+requests==2.31.0
+pyinstaller==6.3.0
+jaraco.classes
+jaraco.text
+jaraco.functools
+setuptools
+platformdirs
+# مكتبات للميزات الذكية الجديدة
+pytesseract==0.3.10  # OCR لقراءة الروشتات
+gtts==2.5.0  # Text-to-Speech للداشبورد الصوتي
+pyttsx3==2.90  # بديل Text-to-Speech محلي
+pandas==2.1.3  # تحليل البيانات للتنبؤ
+numpy==1.26.2  # حسابات رياضية

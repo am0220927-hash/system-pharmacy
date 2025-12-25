@@ -1,0 +1,21 @@
+{
+  "name": "pharmacy-management-system",
+  "version": "1.0.0",
+  "description": "نظام إدارة الصيدليات المتطور",
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:windows": "tauri build --target x86_64-pc-windows-msvc",
+    "build:linux": "tauri build --target x86_64-unknown-linux-gnu",
+    "build:macos": "tauri build --target x86_64-apple-darwin"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^1.5.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0"
+  }
+}
+
